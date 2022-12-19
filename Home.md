@@ -1,4 +1,4 @@
-# QmlEase: 快速构建基于 QML 的现代化桌面应用框架
+## QmlEase: 快速构建基于 QML 的现代化桌面应用框架
 
 qmlease 是为 python 开发者提供的 qml 可视化界面快速构建方案. 它在 python 端封装了大量模块, 以实现良好的 python-qml 交互开发体验.
 
