@@ -9,5 +9,5 @@
 
 ## 目录
 
-1. [简介](./Home.md)
-2. [安装](./Installation.md)
+1. [[简介|Home]]
+2. [[安装|Installation]]
