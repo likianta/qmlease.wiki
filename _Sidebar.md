@@ -11,3 +11,5 @@
 
 1. [[简介|Home]]
 2. [[安装|Installation]]
+3. 快速开始
+    1. [[如何运行一个应用|QuickStart/RunApp]]
