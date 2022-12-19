@@ -22,7 +22,7 @@ pip install pyqt5
 
 qmlease 会自动检测你的 python 环境中安装的 qt 库 (你也可以强制指定一个). 该特性是由 [qtpy](https://github.com/spyder-ide/qtpy) 提供支持.
 
-## 如何指定 Qt 版本 (关于 QtPy)
+## 附: 如何指定 Qt 版本 (关于 QtPy)
 
 qtpy 为 pyside 和 pyqt 提供了一层统一的 API 来调用. 它的导入名称偏向于 pyside 的模块命名规则 (比如, `from qtpy.QtCore import Property, Signal, Slot`).
 
